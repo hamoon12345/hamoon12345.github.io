@@ -1,6 +1,6 @@
 ---
 title: "developing evasive loader and evading tow commercial EDR practically"
-date: 2026-12-11 00:00:00 +0000
+date: 2026-12-10 00:00:00 +0000
 categories: [Red Team, tools]
 tags: [tool, hardening, opsec, tools]
 description: ""
